@@ -1,0 +1,4 @@
+stable-baselines3==2.9.2
+gymnasium==1.4.0
+numpy==2.5.5
+torch==2.15.0
